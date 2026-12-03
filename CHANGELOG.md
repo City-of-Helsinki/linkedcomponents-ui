@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.28.4](https://github.com/City-of-Helsinki/linkedcomponents-ui/compare/linkedcomponents-ui-v1.28.3...linkedcomponents-ui-v1.28.4) (2026-12-03)
+
+
+### Dependencies
+
+* Bump react-router from 8.3.0 to 8.5.1 ([0d337f5](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/0d337f574d4d29372f4f758b73453b471a355f5a))
+
 ## [1.28.3](https://github.com/City-of-Helsinki/linkedcomponents-ui/compare/linkedcomponents-ui-v1.28.2...linkedcomponents-ui-v1.28.3) (2026-11-26)
 
 
