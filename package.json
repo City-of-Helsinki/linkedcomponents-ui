@@ -23,7 +23,7 @@
     "compressorjs": "^1.2.1",
     "copy-to-clipboard": "^3.3.3",
     "date-fns": "2.16.1",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "formik": "2.4.5",
     "graphql-tag": "^2.12.6",
     "hds-core": "^6.0.2",
