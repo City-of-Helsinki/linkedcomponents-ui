@@ -14,7 +14,7 @@ importers:
     dependencies:
       '@apollo/client':
         specifier: ^3.10.1
-        version: 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@ckeditor/ckeditor5-react':
         specifier: ^12.0.0
         version: 12.0.0(ckeditor5@49.0.1(supports-color@7.2.0))(react@19.2.7)
@@ -35,10 +35,10 @@ importers:
         version: 9.15.0(react@19.2.7)
       apollo-link-rest:
         specifier: ^0.9.0
-        version: 0.9.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(graphql@16.8.1)(qs@6.16.1)
+        version: 0.9.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(graphql@16.8.1)(qs@6.16.1)
       apollo-link-sentry:
         specifier: 4.4.0
-        version: 4.4.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(@sentry/core@9.15.0)(graphql@16.8.1)
+        version: 4.4.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(@sentry/core@9.15.0)(graphql@16.8.1)
       browser-image-compression:
         specifier: ^2.0.2
         version: 2.0.2
@@ -71,7 +71,7 @@ importers:
         version: 6.0.2
       hds-react:
         specifier: ^6.0.2
-        version: 6.0.2(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(postcss@8.5.31)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+        version: 6.0.2(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(postcss@8.5.31)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       html-tags:
         specifier: ^3.3.1
         version: 3.3.1
@@ -4892,20 +4892,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4998,7 +4986,7 @@ snapshots:
 
   '@adobe/css-tools@4.4.2': {}
 
-  '@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
+  '@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)':
     dependencies:
       '@graphql-typed-document-node/core': 3.2.0(graphql@16.8.1)
       '@wry/caches': 1.0.1
@@ -5015,7 +5003,7 @@ snapshots:
       tslib: 2.8.1
       zen-observable-ts: 1.2.5
     optionalDependencies:
-      graphql-ws: 6.0.8(graphql@16.8.1)(ws@8.22.0)
+      graphql-ws: 6.0.8(graphql@16.8.1)(ws@8.23.1)
       react: 19.2.7
       react-dom: 19.2.7(react@19.2.7)
     transitivePeerDependencies:
@@ -6471,10 +6459,10 @@ snapshots:
       '@graphql-tools/utils': 12.0.3(graphql@16.8.1)
       '@whatwg-node/disposablestack': 0.0.6
       graphql: 16.8.1
-      graphql-ws: 6.0.8(graphql@16.8.1)(ws@8.21.0)
-      isows: 1.0.7(ws@8.21.0)
+      graphql-ws: 6.0.8(graphql@16.8.1)(ws@8.23.1)
+      isows: 1.0.7(ws@8.23.1)
       tslib: 2.8.1
-      ws: 8.21.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bufferutil
@@ -6501,9 +6489,9 @@ snapshots:
       '@graphql-tools/utils': 12.0.3(graphql@16.8.1)
       '@types/ws': 8.18.2
       graphql: 16.8.1
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -6637,10 +6625,10 @@ snapshots:
       '@whatwg-node/fetch': 0.12.1
       '@whatwg-node/promise-helpers': 2.0.0
       graphql: 16.8.1
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       sync-fetch: 0.7.1
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@types/node'
@@ -7562,15 +7550,15 @@ snapshots:
       normalize-path: 3.0.0
       picomatch: 2.3.2
 
-  apollo-link-rest@0.9.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(graphql@16.8.1)(qs@6.16.1):
+  apollo-link-rest@0.9.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(graphql@16.8.1)(qs@6.16.1):
     dependencies:
-      '@apollo/client': 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@apollo/client': 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       graphql: 16.8.1
       qs: 6.16.1
 
-  apollo-link-sentry@4.4.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(@sentry/core@9.15.0)(graphql@16.8.1):
+  apollo-link-sentry@4.4.0(@apollo/client@3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7))(@sentry/core@9.15.0)(graphql@16.8.1):
     dependencies:
-      '@apollo/client': 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@apollo/client': 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@sentry/core': 9.15.0
       deepmerge: 4.3.1
       dot-prop: 6.0.1
@@ -8554,18 +8542,11 @@ snapshots:
       graphql: 16.8.1
       tslib: 2.8.1
 
-  graphql-ws@6.0.8(graphql@16.8.1)(ws@8.21.0):
+  graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1):
     dependencies:
       graphql: 16.8.1
     optionalDependencies:
-      ws: 8.21.0
-
-  graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0):
-    dependencies:
-      graphql: 16.8.1
-    optionalDependencies:
-      ws: 8.22.0
-    optional: true
+      ws: 8.23.1
 
   graphql@16.8.1: {}
 
@@ -8680,9 +8661,9 @@ snapshots:
 
   hds-design-tokens@6.0.2: {}
 
-  hds-react@6.0.2(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(postcss@8.5.31)(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
+  hds-react@6.0.2(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(postcss@8.5.31)(react-dom@19.2.7(react@19.2.7))(react@19.2.7):
     dependencies:
-      '@apollo/client': 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.22.0))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
+      '@apollo/client': 3.13.5(@types/react@19.2.16)(graphql-ws@6.0.8(graphql@16.8.1)(ws@8.23.1))(graphql@16.8.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@babel/runtime': 7.29.7
       '@hookform/resolvers': 2.9.11(react-hook-form@7.77.0(react@19.2.7))
       '@juggle/resize-observer': 3.2.0
@@ -8893,13 +8874,13 @@ snapshots:
 
   isexe@2.0.0: {}
 
-  isomorphic-ws@5.0.0(ws@8.22.0):
+  isomorphic-ws@5.0.0(ws@8.23.1):
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.1
 
-  isows@1.0.7(ws@8.21.0):
+  isows@1.0.7(ws@8.23.1):
     dependencies:
-      ws: 8.21.0
+      ws: 8.23.1
 
   istanbul-lib-coverage@3.2.2: {}
 
@@ -8942,7 +8923,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.21.0
+      ws: 8.23.1
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -10482,9 +10463,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.21.0: {}
-
-  ws@8.22.0: {}
+  ws@8.23.1: {}
 
   xml-js@1.6.11:
     dependencies:
