@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.28.5](https://github.com/City-of-Helsinki/linkedcomponents-ui/compare/linkedcomponents-ui-v1.28.4...linkedcomponents-ui-v1.28.5) (2026-12-12)
+
+
+### Dependencies
+
+* Bump cross-spawn from 7.0.6 to 7.1.2 ([aaec2f6](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/aaec2f6edddea0e6fe7e4fd22fcd0e5eefadba44))
+* Bump dompurify from 3.4.17 to 3.5.0 ([b125012](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/b1250123d73d27ac4fe3b8ac56d2678103105010))
+* Bump ws from 8.21.0 to 8.23.1 ([3e758de](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/3e758de4b144202f14e9bb08d284f36a41e37b84))
+
 ## [1.28.4](https://github.com/City-of-Helsinki/linkedcomponents-ui/compare/linkedcomponents-ui-v1.28.3...linkedcomponents-ui-v1.28.4) (2026-12-03)
 
 
