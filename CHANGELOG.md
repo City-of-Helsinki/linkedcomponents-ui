@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.29.0](https://github.com/City-of-Helsinki/linkedcomponents-ui/compare/linkedcomponents-ui-v1.28.4...linkedcomponents-ui-v1.29.0) (2026-12-19)
+
+
+### Features
+
+* Pnpm update to version 12.28.0 ([7bbfa58](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/7bbfa588be020174c0f4261c210142ff06b646f7))
+
+
+### Dependencies
+
+* Bump cross-spawn from 7.0.6 to 7.1.2 ([aaec2f6](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/aaec2f6edddea0e6fe7e4fd22fcd0e5eefadba44))
+* Bump dompurify from 3.4.17 to 3.5.0 ([b125012](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/b1250123d73d27ac4fe3b8ac56d2678103105010))
+* Bump ws from 8.21.0 to 8.23.1 ([3e758de](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/3e758de4b144202f14e9bb08d284f36a41e37b84))
+* Patch vulnerable vite Refs: LINK-2706 ([3ad03cc](https://github.com/City-of-Helsinki/linkedcomponents-ui/commit/3ad03ccd340a2d6494ac6d2d46760cc8fbf6ca3b))
+
 ## [1.28.4](https://github.com/City-of-Helsinki/linkedcomponents-ui/compare/linkedcomponents-ui-v1.28.3...linkedcomponents-ui-v1.28.4) (2026-12-03)
 
 
